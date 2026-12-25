@@ -49,8 +49,8 @@
 <rect x="305.5" y="147" width="23.5" height="31" rx="3" fill="#d6efe2" opacity="1"/>
 <text x="317.25" y="167" font-size="12" font-weight="600" class="ink" text-anchor="middle">1</text>
 <text x="14" y="215" font-size="15" font-weight="600" class="" text-anchor="start">emilpetrov.ru</text>
-<text x="153" y="215" font-size="13" font-weight="400" class="dim" text-anchor="start">29.10.2026</text>
-<text x="330" y="215" font-size="14" font-weight="600" class="" text-anchor="end">3 всего</text>
+<text x="153" y="215" font-size="13" font-weight="400" class="dim" text-anchor="start">25.12.2026</text>
+<text x="330" y="215" font-size="14" font-weight="600" class="" text-anchor="end">4 всего</text>
 <rect x="14.0" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
 <rect x="40.5" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
 <rect x="67.0" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
@@ -63,5 +63,6 @@
 <rect x="226.0" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
 <rect x="252.5" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
 <rect x="279.0" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
-<rect x="305.5" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="305.5" y="226" width="23.5" height="31" rx="3" fill="#d6efe2" opacity="1"/>
+<text x="317.25" y="246" font-size="12" font-weight="600" class="ink" text-anchor="middle">1</text>
 </svg>
