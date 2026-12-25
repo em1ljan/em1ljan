@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="283" viewBox="0 0 344 283">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#1f2824;font-variant-numeric:tabular-nums}.dim{fill:#59665f}.ink{fill:#123f33}.white{fill:white}.bg{fill:#f6f8f7}@media(prefers-color-scheme:dark){.bg{fill:#161b22}text{fill:#edf3f0}.dim{fill:#acb8b2}}</style>
+<rect width="100%" height="100%" rx="8" class="bg"/>
+<text x="14" y="24" font-size="13" font-weight="500" class="dim" text-anchor="start">Коммиты по неделям</text>
+<text x="330" y="24" font-size="13" font-weight="500" class="dim" text-anchor="end">5 окт — 27 дек</text>
+<text x="14" y="57" font-size="15" font-weight="600" class="" text-anchor="start">ДАИС Радар</text>
+<text x="153" y="57" font-size="13" font-weight="400" class="dim" text-anchor="start">23.12.2026</text>
+<text x="330" y="57" font-size="14" font-weight="600" class="" text-anchor="end">223 всего</text>
+<rect x="14.0" y="68" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="40.5" y="68" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="67.0" y="68" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="93.5" y="68" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="120.0" y="68" width="23.5" height="31" rx="3" fill="#92d7b4" opacity="1"/>
+<text x="131.75" y="88" font-size="12" font-weight="600" class="ink" text-anchor="middle">12</text>
+<rect x="146.5" y="68" width="23.5" height="31" rx="3" fill="#104a38" opacity="1"/>
+<text x="158.25" y="88" font-size="12" font-weight="600" class="white" text-anchor="middle">36</text>
+<rect x="173.0" y="68" width="23.5" height="31" rx="3" fill="#92d7b4" opacity="1"/>
+<text x="184.75" y="88" font-size="12" font-weight="600" class="ink" text-anchor="middle">13</text>
+<rect x="199.5" y="68" width="23.5" height="31" rx="3" fill="#104a38" opacity="1"/>
+<text x="211.25" y="88" font-size="12" font-weight="600" class="white" text-anchor="middle">71</text>
+<rect x="226.0" y="68" width="23.5" height="31" rx="3" fill="#104a38" opacity="1"/>
+<text x="237.75" y="88" font-size="12" font-weight="600" class="white" text-anchor="middle">53</text>
+<rect x="252.5" y="68" width="23.5" height="31" rx="3" fill="#d6efe2" opacity="1"/>
+<text x="264.25" y="88" font-size="12" font-weight="600" class="ink" text-anchor="middle">2</text>
+<rect x="279.0" y="68" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="305.5" y="68" width="23.5" height="31" rx="3" fill="#104a38" opacity="1"/>
+<text x="317.25" y="88" font-size="12" font-weight="600" class="white" text-anchor="middle">35</text>
+<text x="14" y="136" font-size="15" font-weight="600" class="" text-anchor="start">Innopa</text>
+<text x="153" y="136" font-size="13" font-weight="400" class="dim" text-anchor="start">20.12.2026</text>
+<text x="330" y="136" font-size="14" font-weight="600" class="" text-anchor="end">191 всего</text>
+<rect x="14.0" y="147" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="40.5" y="147" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="67.0" y="147" width="23.5" height="31" rx="3" fill="#d6efe2" opacity="1"/>
+<text x="78.75" y="167" font-size="12" font-weight="600" class="ink" text-anchor="middle">4</text>
+<rect x="93.5" y="147" width="23.5" height="31" rx="3" fill="#92d7b4" opacity="1"/>
+<text x="105.25" y="167" font-size="12" font-weight="600" class="ink" text-anchor="middle">5</text>
+<rect x="120.0" y="147" width="23.5" height="31" rx="3" fill="#92d7b4" opacity="1"/>
+<text x="131.75" y="167" font-size="12" font-weight="600" class="ink" text-anchor="middle">9</text>
+<rect x="146.5" y="147" width="23.5" height="31" rx="3" fill="#237957" opacity="1"/>
+<text x="158.25" y="167" font-size="12" font-weight="600" class="white" text-anchor="middle">18</text>
+<rect x="173.0" y="147" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="199.5" y="147" width="23.5" height="31" rx="3" fill="#237957" opacity="1"/>
+<text x="211.25" y="167" font-size="12" font-weight="600" class="white" text-anchor="middle">16</text>
+<rect x="226.0" y="147" width="23.5" height="31" rx="3" fill="#92d7b4" opacity="1"/>
+<text x="237.75" y="167" font-size="12" font-weight="600" class="ink" text-anchor="middle">5</text>
+<rect x="252.5" y="147" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="279.0" y="147" width="23.5" height="31" rx="3" fill="#d6efe2" opacity="1"/>
+<text x="290.75" y="167" font-size="12" font-weight="600" class="ink" text-anchor="middle">1</text>
+<rect x="305.5" y="147" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<text x="14" y="215" font-size="15" font-weight="600" class="" text-anchor="start">emilpetrov.ru</text>
+<text x="153" y="215" font-size="13" font-weight="400" class="dim" text-anchor="start">29.10.2026</text>
+<text x="330" y="215" font-size="14" font-weight="600" class="" text-anchor="end">3 всего</text>
+<rect x="14.0" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="40.5" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="67.0" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="93.5" y="226" width="23.5" height="31" rx="3" fill="#d6efe2" opacity="1"/>
+<text x="105.25" y="246" font-size="12" font-weight="600" class="ink" text-anchor="middle">1</text>
+<rect x="120.0" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="146.5" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="173.0" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="199.5" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="226.0" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="252.5" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="279.0" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+<rect x="305.5" y="226" width="23.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
+</svg>
