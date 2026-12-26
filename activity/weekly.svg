@@ -7,8 +7,8 @@
 <text x="413" y="32" font-size="14" font-weight="500" class="dim" text-anchor="start">По неделям</text>
 <text x="739" y="32" font-size="14" font-weight="500" class="dim" text-anchor="end">5 окт — 27 дек</text>
 <text x="21" y="80" font-size="17" font-weight="600" class="" text-anchor="start">ДАИС Радар</text>
-<text x="238" y="81" font-size="23" font-weight="650" class="" text-anchor="end">224</text>
-<text x="296" y="80" font-size="15" font-weight="400" class="dim" text-anchor="start">25.12.2026</text>
+<text x="238" y="81" font-size="23" font-weight="650" class="" text-anchor="end">225</text>
+<text x="296" y="80" font-size="15" font-weight="400" class="dim" text-anchor="start">26.12.2026</text>
 <rect x="413.0" y="59" width="24.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
 <rect x="440.5" y="59" width="24.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
 <rect x="468.0" y="59" width="24.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
@@ -27,7 +27,7 @@
 <text x="672.75" y="79" font-size="12" font-weight="600" class="ink" text-anchor="middle">2</text>
 <rect x="688.0" y="59" width="24.5" height="31" rx="3" fill="#87998e" opacity="0.14"/>
 <rect x="715.5" y="59" width="24.5" height="31" rx="3" fill="#104a38" opacity="1"/>
-<text x="727.75" y="79" font-size="12" font-weight="600" class="white" text-anchor="middle">36</text>
+<text x="727.75" y="79" font-size="12" font-weight="600" class="white" text-anchor="middle">37</text>
 <text x="21" y="135" font-size="17" font-weight="600" class="" text-anchor="start">Innopa</text>
 <text x="238" y="136" font-size="23" font-weight="650" class="" text-anchor="end">192</text>
 <text x="296" y="135" font-size="15" font-weight="400" class="dim" text-anchor="start">25.12.2026</text>
