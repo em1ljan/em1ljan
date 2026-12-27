@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Закупки · Эмиль Петров</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: auto;
+      padding: 0 5vw 60px;
+      max-width: 1210px;
+      background: #f5f6f3;
+      color: #171917;
+      font: 16px/1.48 system-ui;
+    }
+    nav,
+    header,
+    .line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    nav {
+      padding: 24px 0;
+      border-bottom: 1px solid #d9ddd8;
+    }
+    nav b {
+      letter-spacing: -0.5px;
+    }
+    header {
+      margin: 32px 0;
+    }
+    h1 {
+      font-size: clamp(29px, 4vw, 48px);
+      letter-spacing: -0.05em;
+      margin: 0;
+      line-height: 1.12;
+    }
+    p {
+      margin: 8px 0;
+    }
+    h2 {
+      margin: 0 0 16px;
+      letter-spacing: -0.04em;
+      font-size: 22px;
+    }
+    small,
+    label,
+    summary {
+      color: #515852;
+      font-size: 14px;
+    }
+    section {
+      background: white;
+      border: 1px solid #e0e4df;
+      border-radius: 22px;
+      padding: clamp(16px, 2.5vw, 30px);
+    }
+    main {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+    input,
+    button {
+      font: inherit;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid #d5d9d3;
+      min-width: 0;
+    }
+    input {
+      width: 100%;
+      margin-top: 6px;
+      background: #fafbf9;
+      font-size: 16px;
+    }
+    button {
+      background: #171917;
+      color: white;
+      cursor: pointer;
+      border: none;
+      font-weight: 600;
+    }
+    button:disabled {
+      opacity: 0.65;
+    }
+    label {
+      flex: 1;
+    }
+    .wide {
+      width: 100%;
+      margin-top: 14px;
+    }
+    .lime {
+      background: #c2ff65;
+      color: #142000;
+    }
+    .result {
+      background: #171917;
+      color: white;
+      border-radius: 15px;
+      padding: 18px;
+      margin-top: 20px;
+    }
+    .result strong {
+      display: block;
+      font-size: 24px;
+      letter-spacing: -0.04em;
+      color: #c2ff65;
+    }
+    .result p {
+      font-size: 15px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0;
+      font-size: 14px;
+    }
+    td,
+    th {
+      text-align: right;
+      border-bottom: 1px solid #e8ebe7;
+      padding: 10px 0;
+    }
+    td:first-child,
+    th:first-child {
+      text-align: left;
+    }
+    tr:first-child td {
+      font-weight: 700;
+    }
+    th {
+      color: #69716a;
+      font-weight: 500;
+    }
+    details {
+      margin-top: 16px;
+    }
+    summary {
+      cursor: pointer;
+    }
+    #answer {
+      padding: 16px;
+      background: #f1f5ee;
+      border-radius: 14px;
+      margin-top: 14px;
+    }
+    .quick button {
+      background: none;
+      color: #303731;
+      padding: 6px 0;
+      text-align: left;
+      display: block;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .quick {
+      margin: 12px 0;
+    }
+    footer {
+      margin-top: 24px;
+      font-size: 14px;
+      color: #565c51;
+    }
+    a {
+      color: inherit;
+    }
+    pre {
+      white-space: pre-wrap;
+      font: inherit;
+    }
+    [hidden] {
+      display: none !important;
+    }
+    @media (max-width: 840px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+      header {
+        margin: 22px 0;
+      }
+      body {
+        padding: 0 12px 40px;
+      }
+      table {
+        font-size: 12px;
+      }
+      .line {
+        gap: 8px;
+      }
+      nav {
+        font-size: 14px;
+      }
+      nav small {
+        font-size: 12px;
+      }
+    }
+  </style>
+  <nav><b>Эмиль Петров</b><small>Демо · Вымышленные данные</small></nav>
+  <header>
+    <div>
+      <h1>Помощник по закупкам</h1>
+      <p>Выберите поставщика, проверьте условия и подготовьте заявку.</p>
+    </div>
+  </header>
+  <main>
+    <section>
+      <h2>Закупка упаковки</h2>
+      <form id="order">
+        <div class="line">
+          <label
+            >Коробки, шт.<input
+              id="qty"
+              type="number"
+              value="100"
+              min="1"
+              max="10000"
+              required /></label
+          ><label
+            >Срок, дней<input
+              id="days"
+              type="number"
+              value="3"
+              min="1"
+              max="30"
+              required
+          /></label>
+        </div>
+        <button class="wide" id="run">Сравнить предложения</button>
+      </form>
+      <div id="output" aria-live="polite"></div>
+      <button class="wide lime" hidden id="draft">Подготовить заявку</button>
+      <pre id="note" hidden></pre>
+    </section>
+    <section>
+      <h2>Задача или вопрос</h2>
+      <form id="ask">
+        <label
+          >Задайте вопрос своими словами<input
+            id="question"
+            required
+            minlength="2"
+            maxlength="300"
+            value="Кто согласует закупку?"
+        /></label>
+        <button class="wide">Выполнить запрос</button>
+      </form>
+      <div class="quick">
+        <button>Нужно 100 коробок за 3 дня</button
+        ><button>Сравни 200 коробок за 5 дней</button
+        ><button>Как сравнить цены с доставкой?</button
+        ><button>Что приложить к заявке?</button
+        ><button>Кто согласует закупку?</button>
+      </div>
+      <div id="answer" aria-live="polite">
+        Ответ появится здесь вместе с номером пункта.
+      </div>
+      <details>
+        <summary>Открыть весь регламент</summary>
+        <div id="rules"></div>
+      </details>
+    </section>
+  </main>
+  <footer>
+    Поиск по смыслу выполняет локальная модель MiniLM. Суммы и сроки проверяет
+    отдельный инструмент через MCP. Заявка остаётся в браузере.
+    <a href="https://t.me/petrov_emil">Обсудить свою задачу ↗</a>
+  </footer>
+  <script>
+    const $ = (id) => document.getElementById(id),
+      money = (n) => n.toLocaleString("ru-RU") + " ₽";
+    async function api(route, body) {
+      const r = await fetch("/" + route, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      });
+      if (!r.ok) throw Error("Ошибка запроса");
+      return r.json();
+    }
+    let version = 0,
+      searchId = 0;
+    function clear() {
+      version++;
+      $("output").replaceChildren();
+      $("draft").hidden = true;
+      $("note").hidden = true;
+    }
+    $("order").oninput = clear;
+    $("order").onsubmit = async (e) => {
+      e.preventDefault();
+      clear();
+      const id = version,
+        quantity = +$("qty").value,
+        days = +$("days").value;
+      $("run").disabled = true;
+      $("run").textContent = "Сравниваю…";
+      try {
+        const { rows, best, approver } = await api("compare", {
+          quantity,
+          days,
+        });
+        if (id !== version) return;
+        display({ rows, best, approver }, quantity);
+      } catch {
+        if (id === version)
+          $("output").textContent =
+            "Не удалось получить предложения. Проверьте ввод и перезапустите локальный сервер.";
+      } finally {
+        $("run").disabled = false;
+        $("run").textContent = "Сравнить предложения";
+      }
+    };
+    function display({ rows, best, approver }, quantity) {
+      const reason = rows.some((x) => !x.eligible && x.total < best.total)
+        ? "Более дешёвый вариант не укладывается в срок."
+        : "Минимальная сумма с доставкой в указанный срок.";
+      $("output").innerHTML =
+        '<div class="result"><strong>' +
+        best.name +
+        " · " +
+        money(best.total) +
+        "</strong><p>" +
+        reason +
+        "</p><p>" +
+        quantity +
+        " × " +
+        money(best.price) +
+        " + " +
+        money(best.shipping) +
+        " за доставку.</p><p>Согласует " +
+        approver +
+        " (§ 2).</p></div><table><thead><tr><th>Поставщик</th><th>За шт.</th><th>Доставка</th><th>Итого</th></tr></thead><tbody>" +
+        rows
+          .map(
+            (x) =>
+              "<tr><td>" +
+              x.name +
+              "<br>" +
+              x.days +
+              " дн." +
+              (x.eligible ? "" : " · поздно") +
+              "</td><td>" +
+              money(x.price) +
+              "</td><td>" +
+              money(x.shipping) +
+              "</td><td>" +
+              money(x.total) +
+              "</td></tr>",
+          )
+          .join("") +
+        "</tbody></table><small>Сравнение по § 1 и § 3 регламента</small>";
+      $("draft").hidden = false;
+      $("draft").onclick = () => {
+        $("note").hidden = false;
+        $("note").textContent =
+          "Черновик · не отправлен\nПрошу согласовать закупку " +
+          quantity +
+          " шт. у поставщика «" +
+          best.name +
+          "». Срок поставки — " +
+          best.days +
+          " дн. Итого с доставкой " +
+          money(best.total) +
+          ".\nПриложите счёт и сравнение предложений (§ 4).";
+      };
+    }
+    $("ask").onsubmit = async (e) => {
+      e.preventDefault();
+      const id = ++searchId,
+        previous = version;
+      $("answer").textContent = "Ищу в регламенте…";
+      try {
+        let data = await api("search", { question: $("question").value });
+        if (id !== searchId) return;
+        if (data.comparison) {
+          if (previous !== version) {
+            $("answer").textContent = "Параметры изменились. Повторите запрос.";
+            return;
+          }
+          clear();
+          $("qty").value = data.quantity;
+          $("days").value = data.days;
+          display(data.comparison, data.quantity);
+          $("draft").click();
+        }
+        $("answer").textContent = data.answer;
+        if (data.source) {
+          let p = document.createElement("p");
+          p.textContent = data.source;
+          $("answer").append(p);
+        }
+      } catch {
+        if (id === searchId)
+          $("answer").textContent = "Проверьте вопрос и доступность модели.";
+      }
+    };
+    document.querySelectorAll(".quick button").forEach(
+      (b) =>
+        (b.onclick = () => {
+          $("question").value = b.textContent;
+          $("ask").requestSubmit();
+        }),
+    );
+    fetch("/rules")
+      .then((r) => r.json())
+      .then((rs) =>
+        rs.forEach(([n, t]) => {
+          let p = document.createElement("p");
+          p.textContent = n + ". " + t;
+          $("rules").append(p);
+        }),
+      );
+    $("order").requestSubmit();
+  </script>
+</html>
